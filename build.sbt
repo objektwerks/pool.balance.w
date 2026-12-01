@@ -7,7 +7,7 @@ val waypointVersion = "8.0.1" // Don't upgrade due to breaking changes!
 val scalaJavaTimeVersion = "2.6.0"
 val jsoniterVersion = "2.43.0"
 val scalaTestVersion = "3.2.19"
-val oxVersion = "1.1.1"
+val oxVersion = "1.1.2"
 
 lazy val common = Defaults.coreDefaultSettings ++ Seq(
   organization := "objektwerks",
