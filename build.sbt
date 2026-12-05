@@ -12,7 +12,7 @@ val oxVersion = "1.1.2"
 lazy val common = Defaults.coreDefaultSettings ++ Seq(
   organization := "objektwerks",
   version := "2.0.0",
-  scalaVersion := "3.10.1",
+  scalaVersion := "3.10.2-RC1",
   parallelExecution := false,
   scalacOptions ++= Seq(
     "-Wunused:all"
